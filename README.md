@@ -1,7 +1,20 @@
 # LTspice-Analogue-Circuit-Simulations
-When I started a course in analog electronics, I found it hard to understand how signals could be modified to produce a desired output. I needed a way to understand and appreciate the course better, because analog electronics is the foundation of all forms of electronics and semiconductor technology, which can be found all around us. My lecturer once said all electronics circuits can be replicated using analog electronics to some degree. I don't know how true that is but it highlights how germane analog components are, even though they have limitations.
+
+When I started a course on analog electronics, I found it hard to understand how signals could be modified to produce a desired output. I needed a way to understand and appreciate the course better, because analog electronics is the foundation of all forms of electronics and semiconductor technology, which can be found all around us. My lecturer once said all electronics circuits can be replicated using analog electronics to some degree. I don't know how true that is but it highlights how germane analog components are, even though they have limitations.
 
 I am the type of person who likes to learn from visuals or imagine concepts and ideas before I can truly grasp them. I needed a way to understand how differential amplifiers work and how op-amps can be used to perform addition, subtraction, integration and other mathematical operations. I've also always wanted to learn circuit simulation but  when I opened the simulation window for LTSpice for the first time I was overwhelmed. I didn't know what most buttons could do and I couldn't configure any simulation instruction. I came back to LTSpice some weeks ago with a little confidence and I started simulating op-amp circuits. As I drew the schematic and simulated the circuits, I only used the tools I needed. It didn't feel overwhelming anymore and every new tool or function I learned how to use was implemented only because I needed it. I saw the beautiful waveforms I felt I was years away from being able to simulate. And I got to understand my coursework better. 
 
 
 I created this github repo to document my LTspice journey. My wish is for anyone out there to find the areas I could improve on and contribute to the projects. This documentation could also inspire new LTspice users like me who might feel overwhelmed when learning LTspice for the first time.
+
+## The operational amplifier circuits covered in this documentation are:
+1. Unity Gain Buffer (Voltage follower)
+2. Inverting op-amp
+3. Non-inverting op-amp
+4. Inverting Summing Amplifier
+5. Non-Inverting Summing Amplifier
+6. Scaling summing 
+7. Differential-amplifier
+8. Instrument amplifier
+9. Differentiator amplifier
+10. Integrator amplifier
