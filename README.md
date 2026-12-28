@@ -18,8 +18,7 @@ I created this GitHub repository to document my LTspice journey. My wish is for 
 3. Non-inverting op-amp
 4. Inverting Summing Amplifier
 5. Non-Inverting Summing Amplifier
-6. Scaling summing 
-7. Differential-amplifier
-8. Instrument amplifier
-9. Differentiator amplifier
-10. Integrator amplifier
+6. Differential-amplifier
+7. Instrument amplifier
+8. Differentiator amplifier
+9. Integrator amplifier
