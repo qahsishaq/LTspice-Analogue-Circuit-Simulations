@@ -32,7 +32,7 @@ If you are opening LTspice for the first time, here is how to run these simulati
 | 2 | **Inverting Op-Amp** | Amplifies and inverts the input signal | [Inverting op-amp](./inverting-op-amp) |
 | 3 | **Non-Inverting Op-Amp** | Amplifies the input signal in phase | [Non-Inverting op-amp amplifier](./non-inverting-op-amp) |
 | 4 | **Inverting Summing Amplifier** | Adds multiple input voltages together (inverted) | [Inverting summing op-amp](./inverting-summing-amplifier) |
-| 5 | **Non-Inverting Summing Amplifier** | Adds multiple input voltages together (in phase) | [Non-inverting summing op-amp](./non-inverting-summing amplifier) |
+| 5 | **Non-Inverting Summing Amplifier** | Adds multiple input voltages together (in phase) | [Non-inverting summing op-amp](./non-inverting-summing-amplifier) |
 | 6 | **Differential Amplifier** | Amplifies the difference between two signals | [Differential amplifier](./differential-amplifier) |
 | 7 | **Instrumentation Amplifier** | High-gain differential amp for small signals | [Instrumentation amplifier](./instrumentation-amplifier) |
 | 8 | **Differentiator Amplifier** | Outputs a signal proportional to the rate of change | [Differentiator amplifier](./differentiator-amplifier) |
