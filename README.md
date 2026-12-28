@@ -1,7 +1,9 @@
 # LTspice-Analogue-Circuit-Simulations
 
-![Voltage follower LTspice Schematic](Assets/voltage-follower-circuit.png)
-![Voltage follower waveform in LTspice](Assets/voltage-follower-waveform.png)
+| Voltage follower LTspice Schematic | Voltage follower waveform in LTspice |
+| :---: | :---: |
+| ![Voltage follower LTspice Schematic](Assets/voltage-follower-circuit.png) | ![Voltage follower waveform in LTspice](Assets/voltage-follower-waveform.png) |
+
 
 When I started a course on analogue electronics, I found it hard to understand how signals could be modified to produce a desired output. I needed a way to understand and appreciate the course better, because analogue electronics is the foundation of nearly all electronics and semiconductor technology found all around us. My lecturer once said all electronics circuits can be replicated using analog electronics to some degree. Whether or not that is strictly true, it underscores just how fundamental these components remain—even with their limitations.
 
