@@ -28,15 +28,15 @@ If you are opening LTspice for the first time, here is how to run these simulati
 
 | # | Circuit | Description | Files |
 | :-: | :--- | :--- | :--- |
-| 1 | **Unity Gain Buffer (Voltage Follower)** | Buffers a signal with a gain of 1 | `[Link to folder]` |
-| 2 | **Inverting Op-Amp** | Amplifies and inverts the input signal | `[Link to folder]` |
-| 3 | **Non-Inverting Op-Amp** | Amplifies the input signal in phase | `[Link to folder]` |
-| 4 | **Inverting Summing Amplifier** | Adds multiple input voltages together (inverted) | `[Link to folder]` |
-| 5 | **Non-Inverting Summing Amplifier** | Adds multiple input voltages together (in phase) | `[Link to folder]` |
-| 6 | **Differential Amplifier** | Amplifies the difference between two signals | `[Link to folder]` |
-| 7 | **Instrumentation Amplifier** | High-gain differential amp for small signals | `[Link to folder]` |
-| 8 | **Differentiator Amplifier** | Outputs a signal proportional to the rate of change | `[Link to folder]` |
-| 9 | **Integrator Amplifier** | Outputs a signal proportional to the integral of input | `[Link to folder]` |
+| 1 | **Unity Gain Buffer (Voltage Follower)** | Buffers a signal with a gain of 1 | [Voltage follower](./voltage-follower) |
+| 2 | **Inverting Op-Amp** | Amplifies and inverts the input signal | [Inverting op-amp](./inverting-op-amp) |
+| 3 | **Non-Inverting Op-Amp** | Amplifies the input signal in phase | [Non-Inverting op-amp amplifier](./non-inverting-op-amp) |
+| 4 | **Inverting Summing Amplifier** | Adds multiple input voltages together (inverted) | [Inverting summing op-amp](./inverting-summing-amplifier) |
+| 5 | **Non-Inverting Summing Amplifier** | Adds multiple input voltages together (in phase) | [Non-inverting summing op-amp](./non-inverting-summing amplifier) |
+| 6 | **Differential Amplifier** | Amplifies the difference between two signals | [Differential amplifier](./differential-amplifier) |
+| 7 | **Instrumentation Amplifier** | High-gain differential amp for small signals | [Instrumentation amplifier](./instrumentation-amplifier) |
+| 8 | **Differentiator Amplifier** | Outputs a signal proportional to the rate of change | [Differentiator amplifier](./differentiator-amplifier) |
+| 9 | **Integrator Amplifier** | Outputs a signal proportional to the integral of input | [Integrator amplifier](./integrator-amplifier) |
 
 
 
