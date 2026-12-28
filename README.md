@@ -1,4 +1,4 @@
-# LTspice Analogue Circuit Simulations For Everybody
+# LTspice Analogue Circuit Simulations for Everybody
 
 A beginner-friendly collection of analogue electronics simulations and waveforms built in LTspice. Designed to help students visualize how circuits work and to learn circuit simulation step by step.
 
