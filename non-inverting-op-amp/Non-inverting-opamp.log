@@ -1,0 +1,15 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\HP\Desktop\LT\Non-inverting-opamp.net
+Start Time: Mon Dec 28 17:21:36 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.186 seconds.
+
+Files loaded:
+C:\Users\HP\Desktop\LT\Non-inverting-opamp.net
+C:\Users\HP\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
