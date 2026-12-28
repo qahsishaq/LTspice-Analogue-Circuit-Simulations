@@ -22,7 +22,7 @@ If you are opening LTspice for the first time, here is how to run these simulati
 1. Download and install [LTspice](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html).
 2. Clone or download this repository (**Code > Download ZIP**).
 3. Open any `.asc` file in LTspice.
-4. Click the **Run** icon (the little running man) and click on the wire/node you want to probe to see the waveform.
+4. Click the **Run** icon (the small play button) and click on the wire/node you want to probe to see the waveform.
 
 ## Circuits Covered
 
@@ -34,7 +34,7 @@ If you are opening LTspice for the first time, here is how to run these simulati
 | 4 | **Inverting Summing Amplifier** | Adds multiple input voltages together (inverted) | [Inverting summing op-amp](./inverting-summing-amplifier) |
 | 5 | **Non-Inverting Summing Amplifier** | Adds multiple input voltages together (in phase) | [Non-inverting summing op-amp](./non-inverting-summing-amplifier) |
 | 6 | **Differential Amplifier** | Amplifies the difference between two signals | [Differential amplifier](./differential-amplifier) |
-| 7 | **Instrumentation Amplifier** | High-gain differential amp for small signals | [Instrumentation amplifier](./instrumentation-amplifier) |
+| 7 | **Instrumentation Amplifier** | High-gain differential amp for very small signals | [Instrumentation amplifier](./instrumentation-amplifier) |
 | 8 | **Differentiator Amplifier** | Outputs a signal proportional to the rate of change | [Differentiator amplifier](./differentiator-amplifier) |
 | 9 | **Integrator Amplifier** | Outputs a signal proportional to the integral of input | [Integrator amplifier](./integrator-amplifier) |
 
