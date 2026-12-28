@@ -38,7 +38,7 @@ If you are opening LTspice for the first time, here is how to run these simulati
 | 8 | **Differentiator Amplifier** | Outputs a signal proportional to the rate of change | [Differentiator amplifier](./differentiator-amplifier) |
 | 9 | **Integrator Amplifier** | Outputs a signal proportional to the integral of input | [Integrator amplifier](./integrator-amplifier) |
 
-
+![Instrumentation amplifier](instrumentation-amplifier/in-amp-circuit.png)
 
 ## How to Contribute
 
