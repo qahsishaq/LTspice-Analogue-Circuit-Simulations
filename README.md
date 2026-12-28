@@ -1,6 +1,6 @@
 # LTspice-Analogue-Circuit-Simulations
 
-| Voltage follower LTspice Schematic | Voltage follower waveform in LTspice |
+| Voltage follower LTspice Schematic | Voltage follower (Unity gain buffer) waveform in LTspice |
 | :---: | :---: |
 | ![Voltage follower LTspice Schematic](assets/voltage-follower-circuit.png) | ![Voltage follower waveform in LTspice](assets/voltage-follower-waveform.png) |
 
